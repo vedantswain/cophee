@@ -119,6 +119,14 @@ students:
   tenure: "current"
   year: 2027
 
+- name: "Arnav Daultani"
+  link: https://arnavdaultani.com/
+  role: "UG Student"
+  affiliation: "NYU"
+  image: assets/images/people/ad.jpg
+  tenure: "current"
+  year: 2029
+
   
 ## Template
 # - name: "Full Name"
