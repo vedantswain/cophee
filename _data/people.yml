@@ -171,9 +171,6 @@ students:
   year: 2025
 
 collaborators:
-- name: "Mai El Sherif"
-  link: https://profiles.ucsd.edu/may.elsherif
-  affiliation: "UCSD"
 - name: "Javier Hernandez"
   link: https://www.microsoft.com/en-us/research/people/javierh/
   affiliation: "Microsoft"
@@ -198,9 +195,6 @@ collaborators:
 - name: "Qiaosi Wang"
   link: https://www.qiaosiwang.me/
   affiliation: "UC Berkeley"
-- name: "Ziang Xiao"
-  link: https://www.ziangxiao.com/
-  affiliation: "Johns Hopkins"
 - name: "Dong Whi Yoo"
   link: https://www.stewlab.org/yoo
   affiliation: "Indiana University Indianapolis"
