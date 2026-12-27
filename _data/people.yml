@@ -171,33 +171,15 @@ students:
   year: 2025
 
 collaborators:
-- name: "Akshat Choube"
-  link: https://akshat3011.github.io/
-  affiliation: "Northeastern University"
-- name: "Munmun De Choudhury"
-  link: http://www.munmund.net/
-  affiliation: "Georgia Tech"
-- name: "Mai El Sherif"
-  link: https://profiles.ucsd.edu/may.elsherif
-  affiliation: "UCSD"
-- name: "Kaely Hall"
-  link: https://www.linkedin.com/in/kaely-hall/
-  affiliation: "Georgia Tech"
 - name: "Javier Hernandez"
   link: https://www.microsoft.com/en-us/research/people/javierh/
   affiliation: "Microsoft"
 - name: "Nick Jacobson"
   link: https://www.nicholasjacobson.com/
   affiliation: "Dartmouth"
-- name: "Ravi Karkar"
-  link: https://ravikarkar.com/
-  affiliation: "UMass Amherst"
 - name: "Jennifer G. Kim"
   link: https://faculty.cc.gatech.edu/~jkim693/
   affiliation: "Georgia Tech"
-- name: "Alden Lai"
-  link: https://publichealth.nyu.edu/faculty/alden-lai
-  affiliation: "NYU"
 - name: "Uichin Lee"
   link: https://ic.kaist.ac.kr/
   affiliation: "KAIST"
@@ -213,9 +195,6 @@ collaborators:
 - name: "Qiaosi Wang"
   link: https://www.qiaosiwang.me/
   affiliation: "UC Berkeley"
-- name: "Ziang Xiao"
-  link: https://www.ziangxiao.com/
-  affiliation: "Johns Hopkins"
 - name: "Dong Whi Yoo"
   link: https://www.stewlab.org/yoo
   affiliation: "Indiana University Indianapolis"
