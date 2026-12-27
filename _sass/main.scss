@@ -58,6 +58,29 @@ footer {
   }
 }
 
+.activity {
+  padding: 0 $padding-offset;
+}
+
+// Pin the current coffee spot to the bottom of the fixed sidebar. On screens too
+// short to fit it below the header, it stays in the page flow above the footer.
+@media (min-width: 961px) {
+  .activity {
+    float: right;
+    clear: right;
+    width: 680px;
+  }
+}
+
+@media (min-width: 961px) and (min-height: 700px) {
+  .activity {
+    position: fixed;
+    bottom: 1rem;
+    float: none;
+    width: 270px;
+  }
+}
+
 // Custom components
 .info-basic {
   margin-top: 0.4rem;
